@@ -1,6 +1,6 @@
 # DAILY_RUN.md — the 6 a.m. The Payouts run (OffCamCelebs)
 
-Scheduled task "OffCamCelebs daily Payouts run" (trig_01S1V4pKB7F2FRDQq2KmAiPK): 05:58 Moscow every day, delivered into
+**PAUSED 2026-12-11 by Timur ("turn off the routine"); kept, not deleted, so it can be switched back on.** Scheduled task "OffCamCelebs daily Payouts run" (trig_01S1V4pKB7F2FRDQq2KmAiPK): 05:58 Moscow every day, delivered into
 the "the payouts" cloud session (it holds the Aperture Motion Worker and ElevenLabs connectors; this org cannot store
 connectors on a scheduled task, so a fresh session per run would have neither).
 
